@@ -12,7 +12,7 @@
   --accent:#7fff00;
   --accent-2:#5ecb00;
   --accent-3:#b6ff5a;
-  --hero-img:url('https://images.unsplash.com/photo-1552664730-d307ca884978?w=1800&q=90');
+  --hero-img:url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1800&q=90');
   --card:#ffffff;
   --shadow:0 24px 60px rgba(11,15,26,.12);
   --shadow-soft:0 16px 36px rgba(11,15,26,.08);
@@ -107,14 +107,14 @@ img{max-width:100%;display:block}
 /* Hero */
 .hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;background:var(--ink)}
 .hero-bg{position:absolute;inset:0;background:
-  linear-gradient(135deg, rgba(8,18,8,.92) 0%, rgba(12,24,14,.88) 45%, rgba(9,14,10,.92) 100%),
-  radial-gradient(circle at 10% 10%, rgba(127,255,0,.28), transparent 48%),
-  radial-gradient(circle at 90% 20%, rgba(94,203,0,.28), transparent 50%),
+  linear-gradient(135deg, rgba(8,18,8,.72) 0%, rgba(12,24,14,.65) 45%, rgba(9,14,10,.72) 100%),
+  radial-gradient(circle at 10% 10%, rgba(127,255,0,.16), transparent 52%),
+  radial-gradient(circle at 90% 20%, rgba(94,203,0,.16), transparent 55%),
   var(--hero-img);
   background-size:cover;
   background-position:center;
   background-repeat:no-repeat;
-  filter:saturate(1.05) contrast(1.05);
+  filter:saturate(1.08) contrast(1.04);
 }
 .hero-overlay{position:absolute;inset:0;background-image:
   radial-gradient(rgba(255,255,255,.05) 1px, transparent 1px);
